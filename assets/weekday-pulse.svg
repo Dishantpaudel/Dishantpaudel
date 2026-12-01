@@ -27,14 +27,14 @@
 <g transform="translate(0,34)">
 <text class="fg" x="24" y="14" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="13">commits by weekday</text>
 <text class="muted" x="80" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">Mon</text>
-<rect class="bar" x="90" y="26" width="233.0" height="18" rx="4" fill="#7aa2f7"/>
-<text class="muted" x="331.0" y="40" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">372</text>
+<rect class="bar" x="90" y="26" width="239.3" height="18" rx="4" fill="#7aa2f7"/>
+<text class="muted" x="337.3" y="40" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">382</text>
 <text class="muted" x="80" y="68" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">Tue</text>
-<rect class="bar" x="90" y="54" width="253.1" height="18" rx="4" fill="#84a0f7"/>
-<text class="muted" x="351.1" y="68" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">404</text>
+<rect class="bar" x="90" y="54" width="257.4" height="18" rx="4" fill="#84a0f7"/>
+<text class="muted" x="355.4" y="68" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">411</text>
 <text class="muted" x="80" y="96" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">Wed</text>
-<rect class="bar" x="90" y="82" width="207.3" height="18" rx="4" fill="#8f9ff7"/>
-<text class="muted" x="305.3" y="96" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">331</text>
+<rect class="bar" x="90" y="82" width="211.1" height="18" rx="4" fill="#8f9ff7"/>
+<text class="muted" x="309.1" y="96" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">337</text>
 <text class="muted" x="80" y="124" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">Thu</text>
 <rect class="bar" x="90" y="110" width="208.6" height="18" rx="4" fill="#9a9ef7"/>
 <text class="muted" x="306.6" y="124" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">333</text>
@@ -45,12 +45,12 @@
 <rect class="bar" x="90" y="166" width="45.1" height="18" rx="4" fill="#b09bf7"/>
 <text class="muted" x="143.1" y="180" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">72</text>
 <text class="muted" x="80" y="208" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">Sun</text>
-<rect class="bar" x="90" y="194" width="45.7" height="18" rx="4" fill="#bb9af7"/>
-<text class="muted" x="143.7" y="208" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">73</text>
+<rect class="bar" x="90" y="194" width="47.0" height="18" rx="4" fill="#bb9af7"/>
+<text class="muted" x="145.0" y="208" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">75</text>
 <text class="accent" x="24" y="230" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12">→ busiest on Fridays</text>
 <text class="fg" x="470" y="14" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="13">weekly contributions · last 12 months</text>
-<polygon points="470.0,190.0 470.0,190.0 476.7,190.0 483.5,190.0 490.2,190.0 496.9,190.0 503.7,190.0 510.4,190.0 517.1,190.0 523.8,190.0 530.6,190.0 537.3,190.0 544.0,190.0 550.8,190.0 557.5,190.0 564.2,190.0 571.0,190.0 577.7,187.5 584.4,175.6 591.2,165.2 597.9,190.0 604.6,190.0 611.3,190.0 618.1,190.0 624.8,189.5 631.5,188.5 638.3,188.5 645.0,185.5 651.7,175.6 658.5,164.7 665.2,165.2 671.9,189.5 678.7,140.3 685.4,40.0 692.1,101.1 698.8,115.0 705.6,63.8 712.3,123.9 719.0,180.6 725.8,172.6 732.5,173.6 739.2,186.0 746.0,169.6 752.7,173.1 759.4,189.5 766.2,177.6 772.9,144.3 779.6,164.2 786.3,188.0 793.1,179.1 799.8,160.2 806.5,148.3 813.3,127.9 820.0,168.6 820.0,190.0" fill="#7aa2f7" opacity="0.18"/>
-<polyline points="470.0,190.0 476.7,190.0 483.5,190.0 490.2,190.0 496.9,190.0 503.7,190.0 510.4,190.0 517.1,190.0 523.8,190.0 530.6,190.0 537.3,190.0 544.0,190.0 550.8,190.0 557.5,190.0 564.2,190.0 571.0,190.0 577.7,187.5 584.4,175.6 591.2,165.2 597.9,190.0 604.6,190.0 611.3,190.0 618.1,190.0 624.8,189.5 631.5,188.5 638.3,188.5 645.0,185.5 651.7,175.6 658.5,164.7 665.2,165.2 671.9,189.5 678.7,140.3 685.4,40.0 692.1,101.1 698.8,115.0 705.6,63.8 712.3,123.9 719.0,180.6 725.8,172.6 732.5,173.6 739.2,186.0 746.0,169.6 752.7,173.1 759.4,189.5 766.2,177.6 772.9,144.3 779.6,164.2 786.3,188.0 793.1,179.1 799.8,160.2 806.5,148.3 813.3,127.9 820.0,168.6" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-linejoin="round" class="spark"/>
+<polygon points="470.0,190.0 470.0,190.0 476.7,190.0 483.5,190.0 490.2,190.0 496.9,190.0 503.7,190.0 510.4,190.0 517.1,190.0 523.8,190.0 530.6,190.0 537.3,190.0 544.0,190.0 550.8,190.0 557.5,190.0 564.2,190.0 571.0,190.0 577.7,187.5 584.4,175.6 591.2,165.2 597.9,190.0 604.6,190.0 611.3,190.0 618.1,190.0 624.8,189.5 631.5,188.5 638.3,188.5 645.0,185.5 651.7,175.6 658.5,164.7 665.2,165.2 671.9,189.5 678.7,140.3 685.4,40.0 692.1,101.1 698.8,115.0 705.6,63.8 712.3,123.9 719.0,180.6 725.8,172.6 732.5,173.6 739.2,186.0 746.0,169.6 752.7,173.1 759.4,189.5 766.2,177.6 772.9,144.3 779.6,164.2 786.3,188.0 793.1,179.1 799.8,160.2 806.5,148.3 813.3,123.9 820.0,168.6 820.0,190.0" fill="#7aa2f7" opacity="0.18"/>
+<polyline points="470.0,190.0 476.7,190.0 483.5,190.0 490.2,190.0 496.9,190.0 503.7,190.0 510.4,190.0 517.1,190.0 523.8,190.0 530.6,190.0 537.3,190.0 544.0,190.0 550.8,190.0 557.5,190.0 564.2,190.0 571.0,190.0 577.7,187.5 584.4,175.6 591.2,165.2 597.9,190.0 604.6,190.0 611.3,190.0 618.1,190.0 624.8,189.5 631.5,188.5 638.3,188.5 645.0,185.5 651.7,175.6 658.5,164.7 665.2,165.2 671.9,189.5 678.7,140.3 685.4,40.0 692.1,101.1 698.8,115.0 705.6,63.8 712.3,123.9 719.0,180.6 725.8,172.6 732.5,173.6 739.2,186.0 746.0,169.6 752.7,173.1 759.4,189.5 766.2,177.6 772.9,144.3 779.6,164.2 786.3,188.0 793.1,179.1 799.8,160.2 806.5,148.3 813.3,123.9 820.0,168.6" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-linejoin="round" class="spark"/>
 <circle cx="685.4" cy="40.0" r="4" fill="#bb9af7"/>
 <text class="accent2" x="685.4" y="30.0" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="11">peak 302 · Jul 2026</text>
 <line x1="470" y1="190" x2="820" y2="190" stroke="#565f89" stroke-width="1" opacity="0.5"/>
