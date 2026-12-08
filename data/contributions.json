@@ -1,7 +1,7 @@
 {
  "user": "Dishantpaudel",
  "source": "graphql",
- "total": 2098,
+ "total": 2101,
  "days": [
   {
    "date": "2022-07-31",
@@ -6365,6 +6365,10 @@
   },
   {
    "date": "2026-12-07",
+   "count": 3
+  },
+  {
+   "date": "2026-12-08",
    "count": 0
   }
  ]
